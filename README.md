@@ -2,10 +2,8 @@
 
 ## Upcoming
 
-- **PlatformCon - Virtual** Talk: *Building Scalable Kubernetes Governance with Kyverno and CEL*
-- **CNS Munich** Talk (w/ @la-cc): *The Evolution of GitOps in Platform Engineering*
-- **KCD Istanbul** Talk (w/ @la-cc): *The Evolution of GitOps in Platform Engineering*
 - **ContainerDays - Hamburg** Talk: *Running the Runners: How CNCF Powers GitHub Actions at Scale*
+- **KCD UK - Edinburgh** Talk: *Building Scalable Kubernetes Governance with Kyverno and CEL*
 
 ## 2026
 
@@ -13,6 +11,9 @@
 - **KyvernoCon - Co-located at KubeCon EU** Talk: *Beyond Match & Pattern: Mastering Kyverno with CEL* | [Slides](./slides/KOksay-2026-KyvernoCon.pdf) |[Recording](https://www.youtube.com/watch?v=apqGfZ_T4kk)
 - **Maintainer Summit Europe 26** Talk (w/ @jeefy): *Running the Runners: How CNCF Powers GitHub Actions at Scale* | [Slides](./slides/KOksay-2026-MaintainerSummit.pdf) | [Recording](https://www.youtube.com/watch?v=1Nm9TPCwqS8)
 - **KCD Helsinki** Talk (w/ ckavili): *Building Scalable Kubernetes Governance with Kyverno and CEL* | [Slides](./slides/KOksay-2026-KCDHelsinki.pdf)
+- **PlatformCon - Virtual** Talk: *Building Scalable Kubernetes Governance with Kyverno and CEL*
+- **CNS Munich** Talk (w/ @la-cc): *The Evolution of GitOps in Platform Engineering*
+- **KCD Istanbul** Talk (w/ @la-cc): *The Evolution of GitOps in Platform Engineering*
 
 ## 2025
 
