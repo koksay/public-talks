@@ -1,0 +1,18 @@
+on:
+  pull_request_target:
+    types: [labeled, closed]
+jobs:
+  notify:
+    if: >
+      (github.event.action == 'labeled' && github.event.label.name == 'area/ci') ||
+      (github.event.action == 'closed' &&
+       github.event.pull_request.merged == true &&
+       contains(github.event.pull_request.labels.*.name, 'area/ci'))
+    runs-on: ubuntu-latest
+    steps:
+      - uses: slackapi/slack-github-action@v2
+        with:
+          webhook: ${{ secrets.SLACK_WEBHOOK_URL }}
+          webhook-type: incoming-webhook
+          payload: |
+            text: "${{ github.event.action == 'closed' && 'Merged' || 'Opened' }}: ${{ github.event.pull_request.html_url }} — ${{ github.event.pull_request.title }}"
